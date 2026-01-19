@@ -1,0 +1,6 @@
+@JavaAPI_HostAddress = http://localhost:5197
+
+GET {{JavaAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
